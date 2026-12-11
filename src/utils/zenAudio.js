@@ -58,6 +58,13 @@ export const PLAYLIST_TRACKS = [
     display: 'A Pedir Su Mano — Juan Luis Guerra',
     src: 'pedirsumano.m4a',
   },
+  {
+    id: 'welcometoelsur',
+    title: 'Welcome to El Sur',
+    artist: 'Rawayana',
+    display: 'Welcome to El Sur — Rawayana',
+    src: 'welcometoelsur.m4a',
+  },
 ]
 
 class MusicPlayerEngine {
