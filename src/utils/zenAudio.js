@@ -17,6 +17,13 @@ export const PLAYLIST_TRACKS = [
     src: 'bienvenidos.m4a',
   },
   {
+    id: 'raravez',
+    title: 'Rara Vez',
+    artist: 'Milo J',
+    display: 'Rara Vez — Milo J',
+    src: 'raravez.m4a',
+  },
+  {
     id: 'buriedalive',
     title: 'Buried Alive',
     artist: 'Avenged Sevenfold',
