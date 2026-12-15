@@ -59,6 +59,13 @@ export const PLAYLIST_TRACKS = [
     src: 'waitaminute.m4a',
   },
   {
+    id: 'worshipyou',
+    title: 'Worship You',
+    artist: 'Vampire Weekend',
+    display: 'Worship You — Vampire Weekend',
+    src: 'worshipyou.m4a',
+  },
+  {
     id: 'pedirsumano',
     title: 'A Pedir Su Mano',
     artist: 'Juan Luis Guerra 4.40',
